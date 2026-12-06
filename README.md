@@ -4,7 +4,7 @@
 [![Latest Stable Version](https://img.shields.io/packagist/v/davidlienhard/config.svg?style=flat-square)](https://packagist.org/packages/davidlienhard/config)
 [![Source Code](https://img.shields.io/badge/source-davidlienhard/config-blue.svg?style=flat-square)](https://github.com/davidlienhard/config)
 [![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)](https://github.com/davidlienhard/config/blob/master/LICENSE)
-[![Minimum PHP Version](https://img.shields.io/badge/php-%3E%3D%208.0-8892BF.svg?style=flat-square)](https://php.net/)
+[![Minimum PHP Version](https://img.shields.io/badge/php-%3E%3D%208.5-8892BF.svg?style=flat-square)](https://php.net/)
 [![CI Status](https://github.com/davidlienhard/config/actions/workflows/check.yml/badge.svg)](https://github.com/davidlienhard/config/actions/workflows/check.yml)
 
 ## Setup
@@ -15,7 +15,7 @@ You can install through `composer` with:
 composer require davidlienhard/config:^2
 ```
 
-*Note: davidlienhard/config requires PHP 8.0*
+*Note: davidlienhard/config requires PHP 8.5*
 
 ## Examples
 
