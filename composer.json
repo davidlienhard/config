@@ -27,7 +27,7 @@
         "davidlienhard/convert": "^1"
     },
     "require-dev": {
-        "phpunit/phpunit": "^12",
+        "phpunit/phpunit": "^13",
         "squizlabs/php_codesniffer": "^4",
         "phpstan/phpstan": "^2",
         "davidlienhard/coding-standard": "^1",
