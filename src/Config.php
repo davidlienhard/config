@@ -424,6 +424,10 @@ class Config implements ConfigInterface
      */
     private function loadFile(string $file) : array
     {
+        if (\str_contains($file, "/") || \str_contains($file, "\\") || \str_contains($file, "\0")) {
+            throw new FileMismatchException("invalid config file name");
+        }
+
         $parserToUse = null;
         $fileToUse = null;
 

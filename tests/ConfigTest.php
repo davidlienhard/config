@@ -111,6 +111,26 @@ class ConfigTest extends TestCase
     }
 
     #[Test]
+    public function testCannotReadConfigOutsideDirectory() : void
+    {
+        $directory = \sys_get_temp_dir()."/config-".\bin2hex(\random_bytes(8));
+        \mkdir($directory);
+        \mkdir($directory."/config");
+        \file_put_contents($directory."/outside.json", '{"secret":"value"}');
+
+        try {
+            $config = new Config($directory."/config/");
+
+            $this->expectException(MismatchException::class);
+            $config->get("../outside");
+        } finally {
+            \unlink($directory."/outside.json");
+            \rmdir($directory."/config");
+            \rmdir($directory);
+        }
+    }
+
+    #[Test]
     public function testCanReadSimpleFile() : void
     {
         $filesystem = $this->getFilesystem();
